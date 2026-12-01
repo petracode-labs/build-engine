@@ -247,7 +247,7 @@ jobs:
             
               <groupId>com.cognitionbox.petra.stdlib</groupId>
               <artifactId>petra-stdlib</artifactId>
-              <version>0.0.2</version>
+              <version>0.0.24</version>
               <build>
                   <plugins>
                       <plugin>
