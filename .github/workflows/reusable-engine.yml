@@ -137,7 +137,7 @@ jobs:
             // Define allowed regex: Must start with src/ or test/ and end with .java
             // ONLY allow files within the examples namespace. 
             // Blocks org.junit.*, java.lang.*, and other framework shadowing.
-            const allowedPattern = /^(src|test)\/.*\/com\/cognitionbox\/petra\/examples\/.*\.(java|cpp|hpp)$/;
+            const allowedPattern = /^(src|test)\/.*\/com\/cognitionbox\/petra\/examples\/.*\.(java|cpp|hpp|py)$/;
             
             // Prevents overriding key security files by adding new implementation and changing import, by blanket ban of specific security filenames (ignores folder structure)
             const restrictedFiles = ['PetraVerification.java', 'PetraVerificationSecurityGate.java', 'PetraInternalConfigValidator.java'];
@@ -292,7 +292,7 @@ jobs:
                   <dependency>
                      <groupId>com.cognitionbox.petra</groupId>
                      <artifactId>petra-verifier</artifactId>
-                     <version>0.2.91</version>
+                     <version>0.3.0</version>
                    </dependency>
                    <dependency>
                      <groupId>com.cognitionbox.petra.stdlib</groupId>
